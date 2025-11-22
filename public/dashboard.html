@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - DevHub</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="../src/css/styles.css">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <div class="sidebar" id="sidebar">
+            <div class="d-flex align-items-center justify-content-between p-3 border-bottom border-secondary"
+                style="height: 50px;">
+                <span class="fw-bold text-primary" id="logo-text">DevHub</span>
+                <button class="btn btn-sm btn-link text-secondary p-0 d-md-none" id="sidebarClose">
+                    <i class="bi bi-x-lg"></i>
+                </button>
+            </div>
+            <nav class="nav flex-column mt-2">
+                <a class="nav-link active" href="#" title="Editor">
+                    <i class="bi bi-code-square"></i> <span>Editor</span>
+                </a>
+                <a class="nav-link" href="#" title="Files">
+                    <i class="bi bi-folder2-open"></i> <span>Files</span>
+                </a>
+                <a class="nav-link" href="#" title="Git">
+                    <i class="bi bi-git"></i> <span>Git</span>
+                </a>
+                <a class="nav-link" href="#" title="Settings">
+                    <i class="bi bi-gear"></i> <span>Settings</span>
+                </a>
+                <a class="nav-link" href="#" title="Profile">
+                    <i class="bi bi-person-circle"></i> <span>Profile</span>
+                </a>
+            </nav>
+            <div class="mt-auto p-3 border-top border-secondary">
+                <button class="btn btn-sm btn-outline-secondary w-100 mb-2" id="themeToggle">
+                    <i class="bi bi-moon-stars"></i> <span>Theme</span>
+                </button>
+                <a href="#" class="nav-link text-danger p-0" id="logoutBtn">
+                    <i class="bi bi-box-arrow-right"></i> <span>Logout</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Top Bar -->
+            <div class="top-bar">
+                <div class="d-flex align-items-center gap-3">
+                    <button class="btn btn-sm btn-link text-secondary p-0" id="sidebarToggle">
+                        <i class="bi bi-list fs-5"></i>
+                    </button>
+                    <span class="fw-semibold d-none d-sm-block">web-recruitment-task</span>
+                </div>
+
+                <div class="d-flex align-items-center flex-grow-1 mx-4" style="max-width: 500px;">
+                    <div class="input-group input-group-sm">
+                        <span class="input-group-text bg-transparent border-secondary text-secondary"><i
+                                class="bi bi-search"></i></span>
+                        <input type="text"
+                            class="form-control bg-transparent border-secondary text-light"
+                            placeholder="Search files, symbols..." style="color: inherit;">
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-center gap-3">
+                    <div class="dropdown">
+                        <a href="#"
+                            class="d-flex align-items-center text-decoration-none dropdown-toggle text-secondary"
+                            data-bs-toggle="dropdown">
+                            <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center"
+                                style="width: 32px; height: 32px;">
+                                U
+                            </div>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end shadow">
+                            <li><a class="dropdown-item" href="#">Profile</a></li>
+                            <li><a class="dropdown-item" href="#">Directory</a></li>
+                            <li><a class="dropdown-item" href="#">Settings</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item text-danger" href="#" id="logoutBtn2">Sign
+                                    out</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Editor Area -->
+            <div class="editor-container">
+                <!-- Main Editor -->
+                <div class="editor-main">
+                    <div class="editor-tabs">
+                        <div class="editor-tab active">
+                            <i class="bi bi-filetype-js me-2 text-warning"></i> dashboard.js
+                            <i class="bi bi-x ms-2 small text-secondary"></i>
+                        </div>
+                        <div class="editor-tab">
+                            <i class="bi bi-filetype-css me-2 text-primary"></i> styles.css
+                            <i class="bi bi-x ms-2 small text-secondary"></i>
+                        </div>
+                        <div class="editor-tab">
+                            <i class="bi bi-filetype-html me-2 text-danger"></i> index.html
+                            <i class="bi bi-x ms-2 small text-secondary"></i>
+                        </div>
+                    </div>
+
+                    <!-- Mock Code Editor -->
+                    <div class="code-area" contenteditable="true" spellcheck="false">
+                        // Dashboard Controller
+                        class Dashboard {
+                        constructor() {
+                        this.init();
+                        }
+
+                        init() {
+                        console.log('Dashboard initialized...');
+                        this.setupListeners();
+                        }
+
+                        setupListeners() {
+                        // TODO: Implement sidebar toggle
+                        // TODO: Implement theme switcher
+                        }
+                        }
+
+                        const app = new Dashboard();
+                    </div>
+                </div>
+
+                <!-- Right Panel -->
+                <div class="right-panel">
+                    <div class="panel-header">
+                        File Details
+                    </div>
+                    <div class="panel-content">
+                        <div class="mb-3">
+                            <label class="text-muted small d-block">Path</label>
+                            <span class="text-break">src/js/dashboard.js</span>
+                        </div>
+                        <div class="mb-3">
+                            <label class="text-muted small d-block">Size</label>
+                            <span>2.4 KB</span>
+                        </div>
+                        <div class="mb-3">
+                            <label class="text-muted small d-block">Last Modified</label>
+                            <span>Just now</span>
+                        </div>
+                        <hr class="border-secondary">
+                        <div class="panel-header border-0 px-0 pt-0">
+                            Console Output
+                        </div>
+                        <div class="font-monospace small text-success">
+                            > Build successful<br>
+                            > Starting server...<br>
+                            > Listening on port 3000
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile View (Hidden by default) -->
+            <div id="profile-view" class="d-none p-4">
+                <div class="card bg-dark border-secondary text-light"
+                    style="max-width: 600px; margin: 0 auto;">
+                    <div class="card-header border-secondary">
+                        <h5 class="mb-0"><i class="bi bi-person-circle me-2"></i>User Profile</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="text-center mb-4">
+                            <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center mx-auto"
+                                style="width: 80px; height: 80px; font-size: 2rem;">
+                                <span id="profile-avatar">U</span>
+                            </div>
+                            <h4 class="mt-3" id="profile-username">User Name</h4>
+                            <p class="text-muted" id="profile-email">user@example.com</p>
+                        </div>
+
+                        <hr class="border-secondary">
+
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label text-secondary small">User ID</label>
+                                <div class="form-control bg-dark border-secondary text-light"
+                                    id="profile-id">#</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label text-secondary small">Account Status</label>
+                                <div class="form-control bg-dark border-secondary text-success">Active
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mt-4 d-flex justify-content-end">
+                            <button class="btn btn-outline-secondary me-2 backToEditorBtn">Back to
+                                Editor</button>
+                            <button class="btn btn-danger" id="deleteAccountBtn" disabled>Delete
+                                Account</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Directory View (Hidden by default) -->
+            <div id="directory-view" class="d-none p-4">
+                <div class="card bg-dark border-secondary text-light">
+                    <div
+                        class="card-header border-secondary d-flex justify-content-between align-items-center">
+                        <h5 class="mb-0"><i class="bi bi-folder2-open me-2"></i>Project Directory</h5>
+                        <button class="btn btn-sm btn-outline-secondary backToEditorBtn">Back to
+                            Editor</button>
+                    </div>
+                    <div class="card-body p-0">
+                        <div class="list-group list-group-flush">
+                            <a href="#"
+                                class="list-group-item list-group-item-action bg-dark text-light border-secondary">
+                                <i class="bi bi-folder-fill text-warning me-2"></i> public/
+                            </a>
+                            <a href="#"
+                                class="list-group-item list-group-item-action bg-dark text-light border-secondary ps-5">
+                                <i class="bi bi-filetype-html text-danger me-2"></i> index.html
+                            </a>
+                            <a href="#"
+                                class="list-group-item list-group-item-action bg-dark text-light border-secondary ps-5">
+                                <i class="bi bi-filetype-html text-danger me-2"></i> signup.html
+                            </a>
+                            <a href="#"
+                                class="list-group-item list-group-item-action bg-dark text-light border-secondary ps-5">
+                                <i class="bi bi-filetype-html text-danger me-2"></i> dashboard.html
+                            </a>
+                            <a href="#"
+                                class="list-group-item list-group-item-action bg-dark text-light border-secondary">
+                                <i class="bi bi-folder-fill text-warning me-2"></i> src/
+                            </a>
+                            <a href="#"
+                                class="list-group-item list-group-item-action bg-dark text-light border-secondary ps-5">
+                                <i class="bi bi-folder-fill text-warning me-2"></i> css/
+                            </a>
+                            <a href="#"
+                                class="list-group-item list-group-item-action bg-dark text-light border-secondary ps-5">
+                                <i class="bi bi-folder-fill text-warning me-2"></i> js/
+                            </a>
+                            <a href="#"
+                                class="list-group-item list-group-item-action bg-dark text-light border-secondary">
+                                <i class="bi bi-folder-fill text-warning me-2"></i> server/
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Git View (Hidden by default) -->
+            <div id="git-view" class="d-none p-4">
+                <div class="card bg-dark border-secondary text-light text-center p-5">
+                    <i class="bi bi-git display-1 text-secondary mb-3"></i>
+                    <h3>Git Integration</h3>
+                    <p class="text-muted">Version control and repository management coming soon.</p>
+                    <div class="mt-3">
+                        <button class="btn btn-outline-secondary backToEditorBtn">Back to
+                            Editor</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Settings View (Hidden by default) -->
+            <div id="settings-view" class="d-none p-4">
+                <div class="card bg-dark border-secondary text-light text-center p-5">
+                    <i class="bi bi-gear display-1 text-secondary mb-3"></i>
+                    <h3>Settings</h3>
+                    <p class="text-muted">Application preferences and configuration options coming soon.</p>
+                    <div class="mt-3">
+                        <button class="btn btn-outline-secondary backToEditorBtn">Back to
+                            Editor</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../src/js/dashboard.js"></script>
+</body>
+
+</html>

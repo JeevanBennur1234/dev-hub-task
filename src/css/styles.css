@@ -1,0 +1,410 @@
+:root {
+    --bg-dark: #1e1e1e;
+    --bg-panel: #252526;
+    --text-primary: #cccccc;
+    --accent-blue: #007acc;
+    --border-color: #3e3e42;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    background-color: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+}
+
+.form-control {
+    background-color: #333333;
+    border: 1px solid var(--border-color);
+    color: white;
+}
+
+.form-control:focus {
+    background-color: #3c3c3c;
+    border-color: var(--accent-blue);
+    color: white;
+    box-shadow: none;
+}
+
+.btn-primary {
+    background-color: var(--accent-blue);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0062a3;
+}
+
+a {
+    color: var(--accent-blue);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Auth Layout */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    background-color: var(--bg-dark);
+}
+
+.auth-image-side {
+    display: none;
+    flex: 1;
+    background: linear-gradient(135deg, #007acc 0%, #003d66 100%);
+    align-items: center;
+    justify-content: center;
+    color: white;
+    padding: 2rem;
+}
+
+.auth-form-side {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background-color: var(--bg-dark);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 450px;
+    background-color: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 2.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Desktop Split View */
+@media (min-width: 992px) {
+    .auth-image-side {
+        display: flex;
+    }
+}
+
+/* Form Enhancements */
+.form-label {
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+.form-control.is-invalid {
+    background-image: none;
+    /* Remove default bootstrap icon if it clashes */
+    border-color: #dc3545;
+}
+
+:root {
+    --bg-dark: #1e1e1e;
+    --bg-panel: #252526;
+    --text-primary: #cccccc;
+    --accent-blue: #007acc;
+    --border-color: #3e3e42;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    background-color: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    color: var(--text-primary);
+}
+
+.form-control {
+    background-color: #333333;
+    border: 1px solid var(--border-color);
+    color: white;
+}
+
+.form-control:focus {
+    background-color: #3c3c3c;
+    border-color: var(--accent-blue);
+    color: white;
+    box-shadow: none;
+}
+
+.btn-primary {
+    background-color: var(--accent-blue);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #0062a3;
+}
+
+a {
+    color: var(--accent-blue);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Auth Layout */
+.auth-wrapper {
+    min-height: 100vh;
+    display: flex;
+    background-color: var(--bg-dark);
+}
+
+.auth-image-side {
+    display: none;
+    flex: 1;
+    background: linear-gradient(135deg, #007acc 0%, #003d66 100%);
+    align-items: center;
+    justify-content: center;
+    color: white;
+    padding: 2rem;
+}
+
+.auth-form-side {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background-color: var(--bg-dark);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 450px;
+    background-color: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 2.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Desktop Split View */
+@media (min-width: 992px) {
+    .auth-image-side {
+        display: flex;
+    }
+}
+
+/* Form Enhancements */
+.form-label {
+    color: var(--text-primary);
+    font-weight: 500;
+}
+
+.form-control.is-invalid {
+    background-image: none;
+    /* Remove default bootstrap icon if it clashes */
+    border-color: #dc3545;
+}
+
+.form-control.is-valid {
+    background-image: none;
+    border-color: #198754;
+}
+
+.invalid-feedback {
+    font-size: 0.875em;
+}
+
+/* Theme Variables - Light Mode Override */
+body.light-mode {
+    --bg-dark: #f3f3f3;
+    --bg-panel: #ffffff;
+    --text-primary: #333333;
+    --border-color: #e1e1e1;
+    --accent-blue: #0078d4;
+}
+
+body.light-mode .form-control {
+    background-color: #ffffff;
+    color: #333333;
+}
+
+body.light-mode .form-control:focus {
+    background-color: #ffffff;
+}
+
+/* Dashboard Layout - UltraEdit Style */
+.dashboard-container {
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background-color: var(--bg-panel);
+    border-right: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+    transition: width 0.3s ease;
+    z-index: 100;
+}
+
+.sidebar.collapsed {
+    width: 60px;
+}
+
+.sidebar .nav-link {
+    color: var(--text-primary);
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    border-left: 3px solid transparent;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: rgba(128, 128, 128, 0.1);
+    color: var(--text-primary);
+    border-left-color: var(--accent-blue);
+}
+
+.sidebar .nav-link i {
+    font-size: 1.2rem;
+    min-width: 24px;
+    margin-right: 12px;
+}
+
+.sidebar.collapsed .nav-link span {
+    display: none;
+    /* Hide text when collapsed */
+}
+
+/* Main Content Area */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-dark);
+    min-width: 0;
+    /* Prevent flex overflow */
+}
+
+/* Top Bar */
+.top-bar {
+    height: 50px;
+    background-color: var(--bg-panel);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 1rem;
+}
+
+/* Editor Area */
+.editor-container {
+    flex: 1;
+    display: flex;
+    overflow: hidden;
+}
+
+.editor-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    border-right: 1px solid var(--border-color);
+}
+
+.editor-tabs {
+    height: 35px;
+    background-color: var(--bg-panel);
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+    overflow-x: auto;
+}
+
+.editor-tab {
+    padding: 0 15px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    font-size: 0.9rem;
+    color: var(--text-primary);
+    border-right: 1px solid var(--border-color);
+    cursor: pointer;
+    user-select: none;
+    background-color: var(--bg-panel);
+}
+
+.editor-tab.active {
+    background-color: var(--bg-dark);
+    border-top: 2px solid var(--accent-blue);
+}
+
+.editor-tab:hover {
+    background-color: rgba(128, 128, 128, 0.05);
+}
+
+.code-area {
+    flex: 1;
+    padding: 1rem;
+    font-family: 'Consolas', 'Monaco', monospace;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--text-primary);
+    overflow: auto;
+    background-color: var(--bg-dark);
+    outline: none;
+    white-space: pre;
+}
+
+/* Right Panel */
+.right-panel {
+    width: 300px;
+    background-color: var(--bg-panel);
+    border-left: 1px solid var(--border-color);
+    display: flex;
+    flex-direction: column;
+}
+
+.panel-header {
+    padding: 10px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-bottom: 1px solid var(--border-color);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.panel-content {
+    padding: 10px;
+    font-size: 0.9rem;
+    overflow-y: auto;
+    flex: 1;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .sidebar {
+        position: absolute;
+        height: 100%;
+        width: 250px;
+        transform: translateX(-100%);
+    }
+
+    .sidebar.open {
+        transform: translateX(0);
+    }
+
+    .right-panel {
+        display: none;
+        /* Hide right panel on mobile for space */
+    }
+}
